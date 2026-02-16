@@ -1,2 +1,6 @@
-* [[ASE-Levels]]
-  * [[ASE-Levels/Critical]]
+<details open>
+  <summary><b>ASE Levels</b></summary>
+
+- [[Critical|ASE-Levels/Critical]]
+
+</details>
