@@ -1,4 +1,4 @@
-<details open>
+<details closed>
   <summary><b>ASE Levels</b></summary>
 
 - [[Critical|ASE-Levels/Critical]]
@@ -8,3 +8,9 @@
 - [[Leader|ASE-Levels/Leader]]
 
 </details>
+<details closed>
+   <summary><b>Dimension Specific Levels</summary>
+
+- [[Cultural|Dimension Specific Levels Cultural]]
+- [[Structural|Dimension Specific Levels Structural]]
+- [[Sovereignty|Dimension Specific Levels Sovereignty]]
