@@ -50,9 +50,9 @@ The enterprises with durable advantage are the ones whose AI gets harder to repl
 
 ## Further Reading
 
-- [Why a Fine-Tuned AI Model Built Around Your Business Will Outperform Any Off-the-Shelf Solution](https://www.11protocol.com)
-- [Take the Free SAE Readiness Assessment](https://www.11protocol.com)
-- [Start a Strategic Conversation with 11protocol](https://www.11protocol.com)
+- [Why a Fine-Tuned AI Model Built Around Your Business Will Outperform Any Off-the-Shelf Solution](https://open.substack.com/pub/11protocol/p/tailor-made-ai)
+- [Take the Free SAE Readiness Assessment](https://www.11protocol.com/resources)
+- [Start a Strategic Conversation with 11protocol](https://www.11protocol.com/contact)
 
 ---
 
