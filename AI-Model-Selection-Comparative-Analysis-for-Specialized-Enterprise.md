@@ -5,6 +5,8 @@
 The decision to move from a general-purpose AI model to a fine-tuned, domain-aligned one is not primarily a technology decision. It is a strategic one — about whether your organization treats AI as a subscription service or as a compounding asset. This reference framework maps the practical differences across cost, risk, capability, and long-term trajectory.
 
 *Use this as a conversation starter with your leadership team or as an input to your AI investment planning.*
+---
+<img width="900" height="450" alt="Gemini_Generated_Image_z9qroiz9qroiz9qr" src="https://github.com/user-attachments/assets/3369dd58-6d9f-4ebc-8321-156fc14deb4b" />
 
 ---
 
