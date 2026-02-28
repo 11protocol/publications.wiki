@@ -14,8 +14,10 @@
 - [[Cultural|Dimension Specific Levels Cultural]]
 - [[Structural|Dimension Specific Levels Structural]]
 - [[Sovereignty|Dimension Specific Levels Sovereignty]]
-
+</details>
 <details closed>
    <summary><b>AI Model Selection</summary>
 
 - [[AI Model Selection/Comparative Analysis for Specialized Enterprise]]
+
+</details>
